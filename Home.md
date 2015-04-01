@@ -1,4 +1,4 @@
-# Documentation API Fubiz Statistiques
+# Documentation API
 
 ### Base URL de l'API
 ```
