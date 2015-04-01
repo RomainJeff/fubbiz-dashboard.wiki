@@ -21,7 +21,10 @@ En cas d'erreur, un objet `message` est retourné.
     "result": [
         {
             "oeuvre_id": "da1e976d-d3a7-11e4-9ff2-0cc47a44c586",
-            "username": "Alice"
+            "username": "Alice",
+            "votes": 333,
+            "facebook": 10,
+            "twitter": 13
         }
     ]
 }
